@@ -19,7 +19,7 @@ require (
 	github.com/tj/go-naturaldate v1.3.0
 	github.com/wailsapp/wails/v2 v2.17.1
 	gopkg.in/yaml.v3 v3.0.1
-	modernc.org/sqlite v1.62.0
+	modernc.org/sqlite v1.63.0
 )
 
 require (
