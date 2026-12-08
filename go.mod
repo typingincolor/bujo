@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	cloud.google.com/go/vision/v2 v2.17.1
-	github.com/charmbracelet/bubbles v1.0.0
+	github.com/charmbracelet/bubbles v1.0.1
 	github.com/charmbracelet/bubbletea v1.3.10
 	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/fatih/color v1.19.0
